@@ -3,7 +3,7 @@
  "package": "banhammer",
  "version": "1.0.0",
  "title": "مكتبة banhammer للغة APL",
- "description": "مكتبة banhammer للغة APL. كلمات عربية للغة APL تلف حزمة banhammer.",
+ "description": "توليد صور GIF متحركة للمطرقة بأسماء عربية: حساب المعاملات ونقاط الارتكاز.",
  "entry": "banhammer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
